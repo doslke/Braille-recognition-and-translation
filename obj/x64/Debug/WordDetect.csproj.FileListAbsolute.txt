@@ -1,0 +1,16 @@
+D:\documents\mv\UI\halcon-app\src\WordDetect\bin\x64\Debug\WordDetect.exe
+D:\documents\mv\UI\halcon-app\src\WordDetect\bin\x64\Debug\WordDetect.pdb
+D:\documents\mv\UI\halcon-app\src\WordDetect\obj\x64\Debug\WordDetect.csproj.AssemblyReference.cache
+D:\documents\mv\UI\halcon-app\src\WordDetect\obj\x64\Debug\WordDetect.Form1.resources
+D:\documents\mv\UI\halcon-app\src\WordDetect\obj\x64\Debug\WordDetect.Properties.Resources.resources
+D:\documents\mv\UI\halcon-app\src\WordDetect\obj\x64\Debug\WordDetect.csproj.GenerateResource.cache
+D:\documents\mv\UI\halcon-app\src\WordDetect\obj\x64\Debug\WordDetect.csproj.CoreCompileInputs.cache
+D:\documents\mv\UI\halcon-app\src\WordDetect\obj\x64\Debug\WordDetect.exe
+D:\documents\mv\UI\halcon-app\src\WordDetect\obj\x64\Debug\WordDetect.pdb
+D:\documents\mv\UI\halcon-app\src\WordDetect\obj\x64\Debug\WordDetect.csproj.CopyComplete
+D:\documents\mv\UI\halcon-app\src\WordDetect\bin\x64\Debug\JsonConverter.Abstractions.dll
+D:\documents\mv\UI\halcon-app\src\WordDetect\bin\x64\Debug\NetLegacySupport.Action.dll
+D:\documents\mv\UI\halcon-app\src\WordDetect\bin\x64\Debug\NetLegacySupport.ConcurrentDictionary.dll
+D:\documents\mv\UI\halcon-app\src\WordDetect\bin\x64\Debug\Newtonsoft.Json.dll
+D:\documents\mv\UI\halcon-app\src\WordDetect\bin\x64\Debug\Stef.Validation.dll
+D:\documents\mv\UI\halcon-app\src\WordDetect\bin\x64\Debug\Newtonsoft.Json.xml

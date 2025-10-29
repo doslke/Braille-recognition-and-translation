@@ -1,0 +1,9 @@
+D:\documents\mv\UI\halcon-app\src\WordDetect\bin\Debug\WordDetect.exe
+D:\documents\mv\UI\halcon-app\src\WordDetect\bin\Debug\WordDetect.pdb
+D:\documents\mv\UI\halcon-app\src\WordDetect\obj\Debug\WordDetect.csproj.AssemblyReference.cache
+D:\documents\mv\UI\halcon-app\src\WordDetect\obj\Debug\WordDetect.Form1.resources
+D:\documents\mv\UI\halcon-app\src\WordDetect\obj\Debug\WordDetect.Properties.Resources.resources
+D:\documents\mv\UI\halcon-app\src\WordDetect\obj\Debug\WordDetect.csproj.GenerateResource.cache
+D:\documents\mv\UI\halcon-app\src\WordDetect\obj\Debug\WordDetect.csproj.CoreCompileInputs.cache
+D:\documents\mv\UI\halcon-app\src\WordDetect\obj\Debug\WordDetect.exe
+D:\documents\mv\UI\halcon-app\src\WordDetect\obj\Debug\WordDetect.pdb
